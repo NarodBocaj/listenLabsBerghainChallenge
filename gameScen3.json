@@ -1,0 +1,90 @@
+
+{
+  "gameId": "e3cb2e1d-a715-4c6b-aa61-7c766dce1e8a",
+  "constraints": [
+    {
+      "attribute": "underground_veteran",
+      "minCount": 500
+    },
+    {
+      "attribute": "international",
+      "minCount": 650
+    },
+    {
+      "attribute": "fashion_forward",
+      "minCount": 550
+    },
+    {
+      "attribute": "queer_friendly",
+      "minCount": 250
+    },
+    {
+      "attribute": "vinyl_collector",
+      "minCount": 200
+    },
+    {
+      "attribute": "german_speaker",
+      "minCount": 800
+    }
+  ],
+  "attributeStatistics": {
+    "relativeFrequencies": {
+      "underground_veteran": 0.6795,
+      "international": 0.5735,
+      "fashion_forward": 0.691,
+      "queer_friendly": 0.04614,
+      "vinyl_collector": 0.04454,
+      "german_speaker": 0.4565
+    },
+    "correlations": {
+      "underground_veteran": {
+        "underground_veteran": 1,
+        "international": -0.0811017577715299,
+        "fashion_forward": -0.169656347550531,
+        "queer_friendly": 0.0371992837675389,
+        "vinyl_collector": 0.0722352115638984,
+        "german_speaker": 0.111887667034228
+      },
+      "international": {
+        "underground_veteran": -0.0811017577715299,
+        "international": 1,
+        "fashion_forward": 0.375711059360155,
+        "queer_friendly": 0.00366933143887117,
+        "vinyl_collector": -0.0308324709818108,
+        "german_speaker": -0.71725293825194
+      },
+      "fashion_forward": {
+        "underground_veteran": -0.169656347550531,
+        "international": 0.375711059360155,
+        "fashion_forward": 1,
+        "queer_friendly": -0.00345309267933775,
+        "vinyl_collector": -0.110247196063585,
+        "german_speaker": -0.35210244615974
+      },
+      "queer_friendly": {
+        "underground_veteran": 0.0371992837675389,
+        "international": 0.00366933143887117,
+        "fashion_forward": -0.00345309267933775,
+        "queer_friendly": 1,
+        "vinyl_collector": 0.479906408031673,
+        "german_speaker": 0.047973811326805
+      },
+      "vinyl_collector": {
+        "underground_veteran": 0.0722352115638984,
+        "international": -0.0308324709818108,
+        "fashion_forward": -0.110247196063585,
+        "queer_friendly": 0.479906408031673,
+        "vinyl_collector": 1,
+        "german_speaker": 0.099844522862699
+      },
+      "german_speaker": {
+        "underground_veteran": 0.111887667034228,
+        "international": -0.71725293825194,
+        "fashion_forward": -0.35210244615974,
+        "queer_friendly": 0.047973811326805,
+        "vinyl_collector": 0.099844522862699,
+        "german_speaker": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "gameId": "082eddc7-8bf8-4f5b-9ff7-3bd1ac6fa3e4",
+  "constraints": [
+    {
+      "attribute": "techno_lover",
+      "minCount": 650
+    },
+    {
+      "attribute": "well_connected",
+      "minCount": 450
+    },
+    {
+      "attribute": "creative",
+      "minCount": 300
+    },
+    {
+      "attribute": "berlin_local",
+      "minCount": 750
+    }
+  ],
+  "attributeStatistics": {
+    "relativeFrequencies": {
+      "techno_lover": 0.6265,
+      "well_connected": 0.47,
+      "creative": 0.06227,
+      "berlin_local": 0.398
+    },
+    "correlations": {
+      "techno_lover": {
+        "techno_lover": 1,
+        "well_connected": -0.469616933267432,
+        "creative": 0.0946331703989159,
+        "berlin_local": -0.654940381560618
+      },
+      "well_connected": {
+        "techno_lover": -0.469616933267432,
+        "well_connected": 1,
+        "creative": 0.141972591404715,
+        "berlin_local": 0.572406780843645
+      },
+      "creative": {
+        "techno_lover": 0.0946331703989159,
+        "well_connected": 0.141972591404715,
+        "creative": 1,
+        "berlin_local": 0.144464595056508
+      },
+      "berlin_local": {
+        "techno_lover": -0.654940381560618,
+        "well_connected": 0.572406780843645,
+        "creative": 0.144464595056508,
+        "berlin_local": 1
+      }
+    }
+  }
+}
